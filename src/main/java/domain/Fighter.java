@@ -41,7 +41,9 @@ public class Fighter {
     public static final int PUNCH_WIDTH = 42;
     public static final int PUNCH_HEIGHT = 24;
     public static final int PUNCH_OFFSET_Y = 34;
+    //</editor-fold>
 
+    //<editor-fold desc="PROPIETATS">
     private int x;
     private int y;
     private int direction;
@@ -52,9 +54,7 @@ public class Fighter {
     private int cooldownTimer;
     private boolean punchConnected;
     private boolean blocking;
-//</editor-fold>
-
-    //<editor-fold desc="PROPIETATS">
+    //</editor-fold>
 
     /**
      * Crea un lluitador dempeus, mirant cap a la direcció indicada.
