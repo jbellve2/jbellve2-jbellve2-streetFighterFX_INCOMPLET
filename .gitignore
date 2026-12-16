@@ -1,0 +1,92 @@
+# ---------------------------------------------------------------------------
+# Gradle
+# ---------------------------------------------------------------------------
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+.gradletasknamecache
+local.properties
+
+# ---------------------------------------------------------------------------
+# Java: compilats, logs i bolcats de memòria
+# ---------------------------------------------------------------------------
+*.class
+hs_err_pid*
+replay_pid*
+*.hprof
+*.jfr
+*.log
+out/
+target/
+classes/
+.mtj.tmp/
+*.ctxt
+
+# ---------------------------------------------------------------------------
+# IDEs i editors
+# ---------------------------------------------------------------------------
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Eclipse / STS
+.classpath
+.project
+.settings/
+.apt_generated/
+.factorypath
+.springBeans
+.sts4-cache/
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+nb-configuration.xml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Altres editors
+*.jdev
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+
+# ---------------------------------------------------------------------------
+# Sistema operatiu
+# ---------------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ---------------------------------------------------------------------------
+# Altres brosses habituals
+# ---------------------------------------------------------------------------
+*.bak
+*.backup
+*.tmp
+*.temp
+*.cache
+.env
+.env.*
+!.env.example
+coverage/
+*.exec
+*.pid
+*.seed

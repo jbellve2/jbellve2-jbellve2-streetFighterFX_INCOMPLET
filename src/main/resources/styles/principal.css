@@ -1,0 +1,116 @@
+/* Shared palette and base typography */
+.root {
+    -color-background: #eef1f6;
+    -color-card: #ffffff;
+    -color-border: #d5dbe6;
+    -color-text: #1f2933;
+    -color-muted: #5b6472;
+    -color-track: #d9dee7;
+    -color-player1: #d62839;
+    -color-player2: #1d6fe0;
+    -color-player2-hover: #155bc0;
+    -color-focus: #0d3f8a;
+    -color-badge-neutral: #e7ebf2;
+    -color-badge-success: #dff3e6;
+    -color-success: #1f9d55;
+
+    -fx-font-family: "System";
+    -fx-font-size: 14px;
+    -fx-background-color: -color-background;
+    -fx-padding: 16px;
+}
+
+.h1 {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-text;
+}
+
+.header-card {
+    -fx-background-color: -color-card;
+    -fx-border-color: -color-border;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 12px 20px 12px 20px;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.08), 14, 0, 0, 3);
+}
+
+.player-name {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-text;
+}
+
+.state-badge {
+    -fx-background-color: -color-badge-neutral;
+    -fx-background-radius: 999px;
+    -fx-padding: 6px 16px 6px 16px;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -color-muted;
+}
+
+.state-won {
+    -fx-background-color: -color-badge-success;
+    -fx-text-fill: -color-success;
+}
+
+.health-bar {
+    -fx-pref-height: 18px;
+}
+
+.health-bar .track {
+    -fx-background-color: -color-track;
+    -fx-background-radius: 9px;
+}
+
+.health-bar .bar {
+    -fx-background-color: -color-player1;
+    -fx-background-insets: 0;
+    -fx-background-radius: 9px;
+}
+
+#PBHealth2 .bar {
+    -fx-background-color: -color-player2;
+}
+
+.arena-card {
+    -fx-background-color: -color-card;
+    -fx-border-color: -color-border;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 10px;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.08), 14, 0, 0, 3);
+}
+
+.footer-card {
+    -fx-background-color: -color-card;
+    -fx-border-color: -color-border;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 8px 20px 8px 20px;
+}
+
+.hint {
+    -fx-font-size: 13px;
+    -fx-text-fill: -color-muted;
+}
+
+.button {
+    -fx-background-color: -color-player2;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 18px 8px 18px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: -color-player2-hover;
+}
+
+.button:focused {
+    -fx-border-color: -color-focus;
+    -fx-border-radius: 8px;
+    -fx-border-width: 2px;
+}
