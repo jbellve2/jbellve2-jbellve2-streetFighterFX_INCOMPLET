@@ -56,6 +56,8 @@ public class Fighter {
     private boolean blocking;
     //</editor-fold>
 
+    //<editor-fold desc="CONSTRUCTOR">
+
     /**
      * Crea un lluitador dempeus, mirant cap a la direcció indicada.
      *
