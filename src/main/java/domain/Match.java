@@ -6,11 +6,17 @@ package domain;
  */
 public class Match {
 
+    //<editor-fold desc="VARIABLES GLOBALS">
+
     /** Posició inicial del jugador 1 (vora esquerra de l'arena). */
     public static final int START_X_PLAYER1 = 130;
 
     /** Posició inicial del jugador 2 (vora dreta de l'arena). */
     public static final int START_X_PLAYER2 = 670;
+
+    //</editor-fold>
+
+    //<editor-fold desc="PROPIETATS">
 
     private Fighter player1;
     private Fighter player2;
@@ -18,10 +24,20 @@ public class Match {
     private boolean draw;
     private Fighter winner;
 
+    //</editor-fold>
+
+    //<editor-fold desc="CONSTRUCTORS">
+
+
     /** Crea una partida nova amb els dos lluitadors a la posició inicial. */
     public Match() {
         restart();
     }
+
+    //</editor-fold>
+
+    //<editor-fold desc="MÈTODES">
+
 
     /** Torna a col·locar els dos lluitadors a la posició inicial i amb tota la salut. */
     public void restart() {
@@ -113,4 +129,6 @@ public class Match {
             winner = player2;
         }
     }
+    //</editor-fold>
+
 }
