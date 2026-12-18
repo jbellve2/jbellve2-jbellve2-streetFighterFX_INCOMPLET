@@ -12,12 +12,12 @@ repositories {
 }
 
 java {
-    sourceCompatibility = JavaVersion.VERSION_11
-    targetCompatibility = JavaVersion.VERSION_11
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
 }
 
 javafx {
-    version = "17.0.13"
+    version = "21.0.6"
     modules = listOf("javafx.controls", "javafx.fxml")
 }
 
