@@ -1,6 +1,6 @@
 # Street Fighter JavaFX
 
-Joc de lluita 1 contra 1 fet amb **Java 11 + JavaFX 17**, **Gradle (Kotlin DSL)**,
+Joc de lluita 1 contra 1 fet amb **Java 21 + JavaFX 21**, **Gradle (Kotlin DSL)**,
 **FXML** i **CSS**. La lògica de la partida viu al paquet `domain` (Java pur,
 sense cap import de `javafx.*`) i la interfície es declara a `FPrincipal.fxml`
 i es dibuixa sobre un `Canvas`
@@ -33,7 +33,7 @@ El bloqueig impedeix el dany i el moviment mentre es manté la tecla premuda.
 ```
 streetFighterJavaFX/
 ├── settings.gradle.kts
-├── build.gradle.kts                  Java 11, JavaFX 17 (plugin), JUnit 5
+├── build.gradle.kts                  Java 21, JavaFX 21 (plugin), JUnit 5
 ├── gradlew / gradlew.bat             Wrapper de Gradle 9
 ├── src/
 │   ├── main/
@@ -58,7 +58,7 @@ streetFighterJavaFX/
 
 ## Requisits
 
-- **JDK 11 o superior** (el projecte compila amb `sourceCompatibility` 11).
+- **JDK 21 o superior** (el projecte compila amb `sourceCompatibility` 21).
 - No cal instal·lar Gradle: el projecte inclou el wrapper.
 
 ## Compilar, provar i executar
@@ -102,7 +102,7 @@ que no afecta el funcionament.
 
 ## Decisions de disseny
 
-- **Java 11 estrictament**: sense `var`, `record`, blocs de text ni lambdas;
+- **Java 21 estrictament**: sense `var`, `record`, blocs de text ni lambdas;
   els esdeveniments es connecten des de l'FXML (`onAction="#handleReplayAction"`)
   i els gestors de teclat es creen amb classes anònimes (`EventHandler`).
 - **Classpath, no module path**: no hi ha `module-info.java`; JavaFX entra com a
